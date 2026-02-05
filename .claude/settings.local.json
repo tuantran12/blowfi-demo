@@ -1,0 +1,9 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(move:*)",
+      "Bash(move Point.svg srcassets )",
+      "Bash(move \"Reward Video.svg\" srcassets)"
+    ]
+  }
+}
